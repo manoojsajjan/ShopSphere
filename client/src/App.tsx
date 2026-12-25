@@ -25,6 +25,7 @@ import AdminProductApprovalsPage from "./pages/AdminProductApprovalsPage";
 import AdminDashboardPage from "./pages/AdminDashboardPage";
 import SellerOrdersPage from "./pages/SellerOrdersPage";
 import AdminUsersPage from "./pages/AdminUsersPage";
+import Footer from "./components/Footer";
 
 function App() {
   return (
@@ -89,8 +90,10 @@ function App() {
                 element={<AdminUsersPage />}
               />
             </Routes>
+         <Footer/>
           </BrowserRouter>
         </CartProvider>
+
       </WishlistProvider>
     </AuthProvider>
   );
